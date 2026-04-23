@@ -1,0 +1,19 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js 'mongodb://felipe255216:gitBB4004@ac-9ziuy5q-shard-00-00.yp9gmmz.mongodb.net:27017,ac-9ziuy5q-shard-00-01.yp9gmmz.mongodb.net:27017,ac-9ziuy5q-shard-00-02.yp9gmmz.mongodb.net:27017/?ssl=true&replicaSet=atlas-gmn3rz-shard-0&authSource=admin&appName=Cluster0'"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongodb": "^7.2.0",
+    "mongoose": "^9.3.1"
+  }
+}
